@@ -1,19 +1,19 @@
 # AI-Gesture-Volume-Control
 AI Hand Gesture Interface Engineered a touchless HCI system using Python, OpenCV, and MediaPipe. Developed a computer vision pipeline to track 21 hand landmarks in real-time, mapping Euclidean finger distances to Windows Core Audio APIs. Achieved zero-latency system automation on standard CPUs, enabling precise, gesture-based volume control
 
-# 🖐️ Real-Time AI Hand Gesture Interface
+#  Real-Time AI Hand Gesture Interface
 
 > **A computer vision-based Human-Computer Interaction (HCI) system that enables touchless control of Windows system audio using real-time hand tracking.**
 
 ---
 
-## 📜 Project Overview
+##  Project Overview
 
 This project replaces traditional hardware peripherals with an AI-driven, touchless interface. By leveraging **Google's MediaPipe** framework and **OpenCV**, the application performs real-time detection of 21 distinct 3D hand landmarks.
 
 The core logic utilizes a custom computer vision pipeline to map the **Euclidean distance** between the thumb and index finger directly to the **Windows Core Audio API** (via `pycaw` and `comtypes`). This results in a seamless, zero-latency volume control experience that operates efficiently on standard CPU architectures without the need for GPU acceleration.
 
-## 🚀 Key Features
+##  Key Features
 
 * **Sub-Millisecond Tracking:** utilizes a single-shot detector model to track hands at 30+ FPS.
 * **Euclidean Distance Mapping:** Converts physical finger proximity (in pixels) to audio scalar values (0.0 to 1.0) using linear interpolation.
@@ -23,7 +23,7 @@ The core logic utilizes a custom computer vision pipeline to map the **Euclidean
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 This project was engineered using the following technologies:
 
@@ -37,7 +37,7 @@ This project was engineered using the following technologies:
 
 ---
 
-## ⚙️ Prerequisites
+##  Prerequisites
 
 Before running the project, ensure you have the following installed:
 
@@ -47,7 +47,7 @@ Before running the project, ensure you have the following installed:
 
 ---
 
-## 📦 Installation Guide
+##  Installation Guide
 
 
 1.  **Install Dependencies**
@@ -58,7 +58,7 @@ Before running the project, ensure you have the following installed:
 
 ---
 
-## 🎮 How to Use
+##  How to Use
 
 1.  **Run the Application:**
     ```bash
@@ -77,7 +77,7 @@ Before running the project, ensure you have the following installed:
 
 ---
 
-## 🧠 How It Works (The Math)
+##  How It Works (The Math)
 
 The system follows a 4-step pipeline:
 
@@ -90,7 +90,7 @@ The system follows a 4-step pipeline:
 
 ---
 
-## 🚧 Troubleshooting
+##  Troubleshooting
 
 * **Error: "AttributeError: module 'mediapipe' has no attribute 'solutions'"**
     * *Fix:* You are likely using Python 3.13 or 3.14. Please uninstall and switch to **Python 3.11**.
@@ -101,7 +101,7 @@ The system follows a 4-step pipeline:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Implement "Smoothing" to reduce volume flicker.
 * Add multi-hand support (Left hand for Brightness, Right hand for Volume).
